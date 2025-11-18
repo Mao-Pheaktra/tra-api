@@ -1,0 +1,484 @@
+[
+  {
+    "id": 1,
+    "image": "https://i.pinimg.com/1200x/3c/31/9d/3c319df1f611847a05326fb34cd6c9d3.jpg",
+    "type": "Apartment",
+    "description": "Spacious apartment in city center.",
+    "street": "123 Main St",
+    "beds": 3,
+    "baths": 2,
+    "garage": 1,
+    "swimmingPool": 1,
+    "owner": "John Doe",
+    "rent": 1200,
+    "city": "New York",
+    "featurePhotos": {
+      "bedroom": "https://i.pinimg.com/736x/1a/6d/52/1a6d52c0341a9f8597bf5b9a2ac3df7f.jpg",
+      "bathroom": "https://i.pinimg.com/1200x/37/1c/1b/371c1bf6ea3f0ccfc74be5dcea90c0c8.jpg",
+      "garage": "https://i.pinimg.com/736x/8d/ff/13/8dff13e28a0f7cc299d4f282b8cae0d1.jpg",
+      "pool": "https://i.pinimg.com/1200x/f0/8e/3c/f08e3c5b5c52f77af826bb5d96f2758e.jpg"
+    }
+  },
+  {
+    "id": 2,
+    "image": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/295090917.jpg?k=d17621b71b0eaa0c7a37d8d8d02d33896cef75145f61e7d96d296d88375a7d39&o=",
+    "type": "Villa",
+    "description": "Luxury villa with private pool.",
+    "street": "456 Ocean Drive",
+    "beds": 5,
+    "baths": 4,
+    "garage": 2,
+    "swimmingPool": 1,
+    "owner": "Jane Smith",
+    "rent": 4500,
+    "city": "Los Angeles",
+    "featurePhotos": {
+      "bedroom": "https://i.pinimg.com/736x/df/46/31/df4631f8f517c12e4f9beefaf24d5f84.jpg",
+      "bathroom": "https://i.pinimg.com/1200x/93/3f/09/933f09501d1ce0fbf8e19a0fb70d1377.jpg",
+      "garage": "https://i.pinimg.com/736x/03/4b/9f/034b9fcdcb2d9dc233a7cdc26c89eac3.jpg",
+      "pool": "https://i.pinimg.com/1200x/74/72/44/747244ad2cd0f01f680ac2f9ce0eecfc.jpg"
+    }
+  },
+  {
+    "id": 3,
+    "image": "https://www.thehousedesigners.com/images/plans/01/AMD/bulk/6740/21166a-front-rendering_m.webp",
+    "type": "Townhouse",
+    "description": "Modern townhouse near downtown.",
+    "street": "789 Elm St",
+    "beds": 4,
+    "baths": 3,
+    "garage": 1,
+    "swimmingPool": 1,
+    "owner": "Mike Johnson",
+    "rent": 2200,
+    "city": "Chicago",
+    "featurePhotos": {
+      "bedroom": "https://i.pinimg.com/736x/41/1b/fd/411bfd966dcf4945b6cc42a7a2df31f2.jpg",
+      "bathroom": "https://i.pinimg.com/1200x/6e/61/3c/6e613c73e4fb41a6c0de2e5f5b2dbf98.jpg",
+      "garage": "https://i.pinimg.com/736x/09/b2/09/09b2093172e9dbdfa5f4d693bb1098a8.jpg",
+      "pool": "https://i.pinimg.com/1200x/9e/37/ce/9e37ce888f3a85e844eb7786fb87cf0b.jpg"
+    }
+  },
+  {
+    "id": 4,
+    "image": "https://thermohouse.ie/wp-content/uploads/2019/04/hero-image.jpg",
+    "type": "House",
+    "description": "Cozy family house with backyard.",
+    "street": "321 Maple Ave",
+    "beds": 3,
+    "baths": 2,
+    "garage": 2,
+    "swimmingPool": 1,
+    "owner": "Emily Davis",
+    "rent": 1800,
+    "city": "Houston",
+    "featurePhotos": {
+      "bedroom": "https://i.pinimg.com/736x/b1/6f/89/b16f89c278a1ad72e36c1a730db3f756.jpg",
+      "bathroom": "https://i.pinimg.com/1200x/cc/78/fc/cc78fc5462e32e82b55a9d1f71df4cf0.jpg",
+      "garage": "https://i.pinimg.com/736x/eb/d0/aa/ebd0aa2fcb281d2785d518e808a0d2df.jpg",
+      "pool": "https://i.pinimg.com/1200x/ea/6f/e4/ea6fe40682f37d04b719529f3a7df321.jpg"
+    }
+  },
+  {
+    "id": 5,
+    "image": "https://archipro.com.au/images/s1/article/building/Form-Apartments-Port-Coogee-by-Stiebel-Eltron-.jpg",
+    "type": "Apartment",
+    "description": "Modern apartment with city view.",
+    "street": "654 Pine St",
+    "beds": 2,
+    "baths": 1,
+    "garage": 1,
+    "swimmingPool": 1,
+    "owner": "David Brown",
+    "rent": 1400,
+    "city": "San Francisco",
+    "featurePhotos": {
+      "bedroom": "https://i.pinimg.com/736x/3f/9a/6f/3f9a6f2c27b23c15b4ea52c6f5b15522.jpg",
+      "bathroom": "https://i.pinimg.com/1200x/72/d7/4c/72d74cfcbfc365b75d27b86455b6fb11.jpg",
+      "garage": "https://i.pinimg.com/736x/02/7e/13/027e13a848a92d9da5fb2d9c0edde79a.jpg",
+      "pool": "https://i.pinimg.com/1200x/34/65/40/346540f03c3e603aea6935c16a4b40c4.jpg"
+    }
+  },
+  {
+    "id": 6,
+    "image": "https://www.myluxoria.com/storage/app/uploads/public/630/77d/1e4/63077d1e4e7a2970728706.jpg",
+    "type": "Villa",
+    "description": "Private villa with garden and pool.",
+    "street": "987 Ocean Blvd",
+    "beds": 6,
+    "baths": 5,
+    "garage": 3,
+    "swimmingPool": 1,
+    "owner": "Sarah Wilson",
+    "rent": 5000,
+    "city": "Miami",
+    "featurePhotos": {
+      "bedroom": "https://i.pinimg.com/736x/47/5d/17/475d1764b6f2e258b9bebe8f8df14d1b.jpg",
+      "bathroom": "https://i.pinimg.com/1200x/0f/82/33/0f8233f73bc5e6e0e2c932a0b501f72e.jpg",
+      "garage": "https://i.pinimg.com/736x/41/a4/bc/41a4bccd9bfb087b904a024f5e2f8413.jpg",
+      "pool": "https://i.pinimg.com/1200x/a1/44/1d/a1441d6b6b7c78ac05687cd697f0eb9a.jpg"
+    }
+  },
+  {
+    "id": 7,
+    "image": "https://www.bhg.com/thmb/H9VV9JNnKl-H1faFXnPlQfNprYw=/1799x0/filters:no_upscale():strip_icc()/white-modern-house-curved-patio-archway-c0a4a3b3-aa51b24d14d0464ea15d36e05aa85ac9.jpg",
+    "type": "House",
+    "description": "Traditional house in quiet neighborhood.",
+    "street": "111 Cedar St",
+    "beds": 3,
+    "baths": 2,
+    "garage": 1,
+    "swimmingPool": 1,
+    "owner": "Robert Miller",
+    "rent": 1600,
+    "city": "Phoenix",
+    "featurePhotos": {
+      "bedroom": "https://i.pinimg.com/736x/5a/13/0b/5a130bcb6e0a9fa9ea315b0d11e65db2.jpg",
+      "bathroom": "https://i.pinimg.com/1200x/07/63/49/0763494cc857b2b9a71a8e7b6b053251.jpg",
+      "garage": "https://i.pinimg.com/736x/04/af/63/04af63bc9463f40ed2cc4e610d08f937.jpg",
+      "pool": "https://i.pinimg.com/1200x/8a/e6/5e/8ae65ef0ece7fe5abd94e3cea8cf0246.jpg"
+    }
+  },
+  {
+    "id": 8,
+    "image": "https://images.adsttc.com/media/images/66f6/0501/2684/7b25/6132/fe3e/medium_jpg/taiyo-service-apartment-ho-khue-architects_1.jpg",
+    "type": "Apartment",
+    "description": "Compact apartment near metro station.",
+    "street": "222 Birch Ave",
+    "beds": 1,
+    "baths": 1,
+    "garage": 2,
+    "swimmingPool": 1,
+    "owner": "Laura Taylor",
+    "rent": 1000,
+    "city": "Seattle",
+    "featurePhotos": {
+      "bedroom": "https://i.pinimg.com/736x/67/6b/1a/676b1a45e324bbd1c76087c701ced362.jpg",
+      "bathroom": "https://i.pinimg.com/1200x/14/0a/72/140a729283d362dfd244a7c791dcf8e5.jpg",
+      "garage": "https://i.pinimg.com/736x/e1/39/02/e13902c92df14e3e39fb8bcbac2b33cd.jpg",
+      "pool": "https://i.pinimg.com/1200x/d5/58/ea/d558eaec50fb8d0b0f3a695a7f28ab30.jpg"
+    }
+  },
+  {
+    "id": 9,
+    "image": "https://media.architecturaldigest.com/photos/6554f858527022b540b4b657/16:9/w_2560%2Cc_limit/GettyImages-1313325675.jpg",
+    "type": "Townhouse",
+    "description": "Townhouse with small garden.",
+    "street": "333 Walnut St",
+    "beds": 3,
+    "baths": 2,
+    "garage": 1,
+    "swimmingPool": 1,
+    "owner": "Daniel Anderson",
+    "rent": 2000,
+    "city": "Denver",
+    "featurePhotos": {
+      "bedroom": "https://i.pinimg.com/736x/32/39/e2/3239e2c71ef0f8745a07b18a4a2734ba.jpg",
+      "bathroom": "https://i.pinimg.com/1200x/d8/f8/96/d8f896f3b04a20f54dea5fe7b6b607c8.jpg",
+      "garage": "https://i.pinimg.com/736x/9f/aa/f0/9faaf024e4bbd178259e4d177ee7d64d.jpg",
+      "pool": "https://i.pinimg.com/1200x/ed/ce/64/edce648b3c623c31fdf17f8456d21bb6.jpg"
+    }
+  },
+  {
+    "id": 10,
+    "image": "https://www.amaviacollection.com/wp-content/uploads/2022/05/Villa-Gaia-1-scaled.jpeg",
+    "type": "Villa",
+    "description": "Luxury villa with ocean view.",
+    "street": "444 Palm St",
+    "beds": 5,
+    "baths": 4,
+    "garage": 2,
+    "swimmingPool": 1,
+    "owner": "Olivia Thomas",
+    "rent": 4800,
+    "city": "San Diego",
+    "featurePhotos": {
+      "bedroom": "https://i.pinimg.com/736x/d6/27/e0/d627e00cc63b1be1a005cd3265561f42.jpg",
+      "bathroom": "https://i.pinimg.com/1200x/34/69/9e/34699e9aa8e1d4adbb40eea17b8d1932.jpg",
+      "garage": "https://i.pinimg.com/736x/91/86/cc/9186ccdb9c10f2b2fc90d1b6d9830e3c.jpg",
+      "pool": "https://i.pinimg.com/1200x/49/5f/87/495f87d7931b745bbfd5c7a4e298e246.jpg"
+    }
+  },
+  {
+    "id": 11,
+    "image": "https://www.maramani.com/cdn/shop/articles/ID_24402-1.jpg?v=1700459989&width=1500",
+    "type": "House",
+    "description": "Charming house near park.",
+    "street": "555 Spruce Rd",
+    "beds": 3,
+    "baths": 2,
+    "garage": 1,
+    "swimmingPool": 1,
+    "owner": "William Moore",
+    "rent": 1700,
+    "city": "Austin",
+    "featurePhotos": {
+      "bedroom": "https://i.pinimg.com/736x/20/b4/ce/20b4ced54ec3ec2f2b58b31c5ab2af4c.jpg",
+      "bathroom": "https://i.pinimg.com/1200x/af/e2/f9/afe2f9bc20b23f42f5c59ce8ce7f55ab.jpg",
+      "garage": "https://i.pinimg.com/736x/95/9e/0d/959e0d4456a9fbd406529f0cc3997412.jpg",
+      "pool": "https://i.pinimg.com/1200x/28/3c/09/283c09926a50f7ef6c5e0ee173a3e7f5.jpg"
+    }
+  },
+  {
+    "id": 12,
+    "image": "https://www.zillowstatic.com/bedrock/app/uploads/sites/47/2025/09/how-to-rent-an-apartment.jpg",
+    "type": "Apartment",
+    "description": "Apartment with balcony and city view.",
+    "street": "666 Willow St",
+    "beds": 2,
+    "baths": 1,
+    "garage": 0,
+    "swimmingPool": 1,
+    "owner": "Sophia Jackson",
+    "rent": 1300,
+    "city": "Boston",
+    "featurePhotos": {
+      "bedroom": "https://i.pinimg.com/736x/4e/71/76/4e717608f71cf9d6a7d8e983b2981512.jpg",
+      "bathroom": "https://i.pinimg.com/1200x/10/5c/59/105c59997e361fe74e5f4d29adb63d1e.jpg",
+      "garage": "https://i.pinimg.com/736x/12/e0/cd/12e0cd582f5bf4ab6eda8f6ea168ad0b.jpg",
+      "pool": "https://i.pinimg.com/1200x/9d/25/c8/9d25c869c2ca6625f728020f1272e699.jpg"
+    }
+  },
+  {
+    "id": 13,
+    "image": "https://assets.site-static.com/userFiles/2959/image/Blog/Professional_Advice/Row_House_vs_Townhouse.jpg",
+    "type": "Townhouse",
+    "description": "Spacious townhouse with modern kitchen.",
+    "street": "777 Chestnut Ave",
+    "beds": 4,
+    "baths": 3,
+    "garage": 2,
+    "swimmingPool": 1,
+    "owner": "James White",
+    "rent": 2400,
+    "city": "Philadelphia",
+    "featurePhotos": {
+      "bedroom": "https://i.pinimg.com/736x/12/ab/34/12ab34cd56ef78gh90ij12kl34mn56op.jpg",
+      "bathroom": "https://i.pinimg.com/1200x/34/cd/56/34cd56ef78gh90ij12kl34mn56op78qr.jpg",
+      "garage": "https://i.pinimg.com/736x/56/ef/78/56ef78gh90ij12kl34mn56op78qr90st.jpg",
+      "pool": "https://i.pinimg.com/1200x/78/gh/90/78gh90ij12kl34mn56op78qr90st12uv.jpg"
+    }
+  },
+  {
+    "id": 14,
+    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-18783099/original/c68969bf-4c68-4685-9502-583553b18ee7.jpeg?im_w=720",
+    "type": "Villa",
+    "description": "Seaside villa with private pool.",
+    "street": "888 Seaside Blvd",
+    "beds": 6,
+    "baths": 5,
+    "garage": 3,
+    "swimmingPool": 1,
+    "owner": "Mia Harris",
+    "rent": 5200,
+    "city": "Los Angeles",
+    "featurePhotos": {
+      "bedroom": "https://i.pinimg.com/736x/aa/11/bb/aa11bb22cc33dd44ee55ff66gg77hh88.jpg",
+      "bathroom": "https://i.pinimg.com/1200x/bb/22/cc/bb22cc33dd44ee55ff66gg77hh88ii99.jpg",
+      "garage": "https://i.pinimg.com/736x/cc/33/dd/cc33dd44ee55ff66gg77hh88ii99jj00.jpg",
+      "pool": "https://i.pinimg.com/1200x/dd/44/ee/dd44ee55ff66gg77hh88ii99jj00kk11.jpg"
+    }
+  },
+  {
+    "id": 15,
+    "image": "https://www.bhg.com/thmb/FcKK-L23QiqiDVjrjLgfa1uFZU8=/4000x0/filters:no_upscale():strip_icc()/101495134_preview-b192d3b7d4b04188a014754b9ffa6f79.jpg",
+    "type": "House",
+    "description": "Family house near schools.",
+    "street": "999 Oak St",
+    "beds": 3,
+    "baths": 2,
+    "garage": 1,
+    "swimmingPool": 1,
+    "owner": "Benjamin Martin",
+    "rent": 1650,
+    "city": "Dallas",
+    "featurePhotos": {
+      "bedroom": "https://i.pinimg.com/736x/11/22/33/11223344556677889900aabbccddeeff.jpg",
+      "bathroom": "https://i.pinimg.com/1200x/44/55/66/44556677889900aabbccddeeff112233.jpg",
+      "garage": "https://i.pinimg.com/736x/77/88/99/77889900aabbccddeeff112233445566.jpg",
+      "pool": "https://i.pinimg.com/1200x/22/33/44/223344556677889900aabbccddeeff11.jpg"
+    }
+  },
+  {
+    "id": 16,
+    "image": "https://jbartlett.org/wp-content/uploads/shutterstock_156818384-1030x684.jpg",
+    "type": "Apartment",
+    "description": "Modern studio apartment.",
+    "street": "101 Elm St",
+    "beds": 1,
+    "baths": 1,
+    "garage": 0,
+    "swimmingPool": 1,
+    "owner": "Chloe Lee",
+    "rent": 1100,
+    "city": "San Jose",
+    "featurePhotos": {
+      "bedroom": "https://i.pinimg.com/736x/aa/bb/11/aabb11cc22dd33ee44ff55gg66hh77ii.jpg",
+      "bathroom": "https://i.pinimg.com/1200x/bb/cc/22/bbcc22dd33ee44ff55gg66hh77ii88.jpg",
+      "garage": "",
+      "pool": "https://i.pinimg.com/1200x/cc/dd/33/ccdd33ee44ff55gg66hh77ii88jj99.jpg"
+    }
+  },
+  {
+    "id": 17,
+    "image": "https://assets.site-static.com/userFiles/2959/image/Blog/Professional_Advice/Benefits_of_Townhomes.jpg",
+    "type": "Townhouse",
+    "description": "Townhouse with rooftop terrace.",
+    "street": "202 Maple Ave",
+    "beds": 4,
+    "baths": 3,
+    "garage": 2,
+    "swimmingPool": 1,
+    "owner": "Alexander King",
+    "rent": 2500,
+    "city": "Orlando",
+    "featurePhotos": {
+      "bedroom": "https://i.pinimg.com/736x/11/22/aa/1122aa33bb44cc55dd66ee77ff88gg99.jpg",
+      "bathroom": "https://i.pinimg.com/1200x/22/33/bb/2233bb44cc55dd66ee77ff88gg99hh00.jpg",
+      "garage": "https://i.pinimg.com/736x/33/44/cc/3344cc55dd66ee77ff88gg99hh00ii11.jpg",
+      "pool": "https://i.pinimg.com/1200x/44/55/dd/4455dd66ee77ff88gg99hh00ii11jj22.jpg"
+    }
+  },
+  {
+    "id": 18,
+    "image": "https://res.cloudinary.com/dw4e01qx8/f_auto,q_auto/images/ow9ro9invlimrgexsozo",
+    "type": "Villa",
+    "description": "Private villa with garden.",
+    "street": "303 Palm Drive",
+    "beds": 5,
+    "baths": 4,
+    "garage": 2,
+    "swimmingPool": 0,
+    "owner": "Ava Scott",
+    "rent": 4700,
+    "city": "Miami",
+    "featurePhotos": {
+      "bedroom": "https://i.pinimg.com/736x/aa/22/bb/aa22bb33cc44dd55ee66ff77gg88hh99.jpg",
+      "bathroom": "https://i.pinimg.com/1200x/bb/33/cc/bb33cc44dd55ee66ff77gg88hh99ii00.jpg",
+      "garage": "https://i.pinimg.com/736x/cc/44/dd/cc44dd55ee66ff77gg88hh99ii00jj11.jpg",
+      "pool": ""
+    }
+  },
+  {
+    "id": 19,
+    "image": "https://i.pinimg.com/736x/79/48/b4/7948b4a25d9a7110c202329eb10cc210.jpg",
+    "type": "House",
+    "description": "Quiet house with backyard.",
+    "street": "404 Cedar St",
+    "beds": 3,
+    "baths": 2,
+    "garage": 1,
+    "swimmingPool": 0,
+    "owner": "Ethan Walker",
+    "rent": 1750,
+    "city": "Atlanta",
+    "featurePhotos": {
+      "bedroom": "https://i.pinimg.com/736x/11/aa/22/11aa22bb33cc44dd55ee66ff77gg88hh99.jpg",
+      "bathroom": "https://i.pinimg.com/1200x/22/bb/33/22bb33cc44dd55ee66ff77gg88hh99ii00.jpg",
+      "garage": "https://i.pinimg.com/736x/33/cc/44/33cc44dd55ee66ff77gg88hh99ii00jj11.jpg",
+      "pool": ""
+    }
+  },
+  {
+    "id": 20,
+    "image": "https://karnakrealestatedevelopments.com/wp-content/uploads/2024/11/%D8%B4%D9%82%D8%A9.jpg",
+    "type": "Apartment",
+    "description": "Apartment near university.",
+    "street": "505 Pine St",
+    "beds": 2,
+    "baths": 1,
+    "garage": 0,
+    "swimmingPool": 1,
+    "owner": "Isabella Young",
+    "rent": 1250,
+    "city": "Austin",
+    "featurePhotos": {
+      "bedroom": "https://i.pinimg.com/736x/aa/11/cc/aa11cc22dd33ee44ff55gg66hh77ii88.jpg",
+      "bathroom": "https://i.pinimg.com/1200x/bb/22/dd/bb22dd33ee44ff55gg66hh77ii88jj99.jpg",
+      "garage": "",
+      "pool": "https://i.pinimg.com/1200x/cc/33/ee/cc33ee44ff55gg66hh77ii88jj99kk00.jpg"
+    }
+  },
+  {
+    "id": 21,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjU0N3tOA3RmzQP3cJXHxfMnf4-61I1D7lT8C_6umhV7nuRu4lJSmP1ebU1ulGMtkxMKY&usqp=CAU",
+    "type": "Townhouse",
+    "description": "Townhouse in residential area.",
+    "street": "606 Walnut St",
+    "beds": 4,
+    "baths": 3,
+    "garage": 2,
+    "swimmingPool": 1,
+    "owner": "Logan Allen",
+    "rent": 2300,
+    "city": "Charlotte",
+    "featurePhotos": {
+      "bedroom": "https://i.pinimg.com/736x/aa/22/11/aa22112233bb44cc55dd66ee77ff88.jpg",
+      "bathroom": "https://i.pinimg.com/1200x/bb/33/22/bb33224455cc66dd77ee88ff99gg00.jpg",
+      "garage": "https://i.pinimg.com/736x/cc/44/33/cc44335566dd77ee88ff99gg00hh11.jpg",
+      "pool": "https://i.pinimg.com/1200x/dd/55/44/dd55446677ee88ff99gg00hh11ii22.jpg"
+    }
+  },
+  {
+    "id": 22,
+    "image": "https://elegantmexico-staging.s3.us-east-2.amazonaws.com/2021/08/Image-095_v2-scaled.jpg",
+    "type": "Villa",
+    "description": "Luxury villa with large pool.",
+    "street": "707 Ocean Blvd",
+    "beds": 6,
+    "baths": 5,
+    "garage": 3,
+    "swimmingPool": 1,
+    "owner": "Ella Wright",
+    "rent": 5500,
+    "city": "Los Angeles",
+    "featurePhotos": {
+      "bedroom": "https://i.pinimg.com/736x/11/22/aa/1122aa33bb44cc55dd66ee77ff88.jpg",
+      "bathroom": "https://i.pinimg.com/1200x/22/33/bb/2233bb44cc55dd66ee77ff88gg99.jpg",
+      "garage": "https://i.pinimg.com/736x/33/44/cc/3344cc55dd66ee77ff88gg99hh00.jpg",
+      "pool": "https://i.pinimg.com/1200x/44/55/dd/4455dd66ee77ff88gg99hh00ii11.jpg"
+    }
+  },
+  {
+    "id": 23,
+    "image": "https://medias.renoassistance.ca/image/upload/ar_4:3,c_crop/v1730239142/renoassistance/residential/articles/2023-12/styles-de-maison/Modern-house-with-pool.jpg",
+    "type": "House",
+    "description": "Modern house in quiet suburb.",
+    "street": "808 Birch Rd",
+    "beds": 3,
+    "baths": 2,
+    "garage": 1,
+    "swimmingPool": 0,
+    "owner": "Liam Hill",
+    "rent": 1600,
+    "city": "Denver",
+    "featurePhotos": {
+      "bedroom": "https://i.pinimg.com/736x/aa/11/22/aa112233bb44cc55dd66ee77ff88.jpg",
+      "bathroom": "https://i.pinimg.com/1200x/bb/22/33/bb223344cc55dd66ee77ff88gg99.jpg",
+      "garage": "https://i.pinimg.com/736x/cc/33/44/cc33445566dd77ee88ff99gg00.jpg",
+      "pool": ""
+    }
+  },
+  {
+    "id": 24,
+    "image": "https://images.airtasker.com/v7/https://airtasker-seo-assets-prod.s3.amazonaws.com/en_AU/1752455339405-multi-story-apartment.jpg",
+    "type": "Apartment",
+    "description": "Apartment with balcony.",
+    "street": "909 Chestnut Ave",
+    "beds": 2,
+    "baths": 1,
+    "garage": 0,
+    "swimmingPool": 1,
+    "owner": "Avery Green",
+    "rent": 1350,
+    "city": "Seattle",
+    "featurePhotos": {
+      "bedroom": "https://i.pinimg.com/736x/aa/33/bb/aa33bb44cc55dd66ee77ff88gg99.jpg",
+      "bathroom": "https://i.pinimg.com/1200x/bb/44/cc/bb44cc55dd66ee77ff88gg99hh00.jpg",
+      "garage": "",
+      "pool": "https://i.pinimg.com/1200x/cc/55/dd/cc55dd66ee77ff88gg99hh00ii11.jpg"
+    }
+  }
+]
+
+
